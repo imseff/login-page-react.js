@@ -1,0 +1,147 @@
+:root {
+  /* Theme colors */
+  --font-color: white;
+  --bg-color: white;
+  --primary-color: rgba(121, 69, 240, 0.94);
+  --border-color: rgba(0, 0, 0, 0.384);
+  --accent-color: #868686;
+  --shadow-color: rgba(0,0,0,.2);
+  --btn: rgb(255, 255, 255);
+}
+
+.dark-theme {
+  --font-color: white;
+  --bg-color: #1a1a1a;
+  --primary-color: #333;
+  --border-color: rgba(255,255,255,0.2);
+  --accent-color: #4cafef;
+  --shadow-color: rgba(0,0,0,0.6);
+}
+
+.container {
+  width: 900px;
+  color: var(--font-color);
+  background-color: var(--primary-color);
+  backdrop-filter: blur(30px);
+  border-radius: 10px;
+  border: 2px solid var(--border-color);
+  box-shadow: 0 0 10px var(--shadow-color);
+  display: flex;
+  margin: auto;
+}
+
+.imgContainer {
+  flex: 1;
+}
+
+.img {
+  width: 100%;
+  height: 100%;
+  border-radius: 8px 0 0 8px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: var(--font-color);
+}
+
+form {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+  padding: 2rem 3rem;
+  background-color: var(--primary-color);
+  color: var(--font-color);
+  border: none;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.inputBox {
+  position: relative;
+  width: 100%;
+  height: 50px;
+  color: var(--font-color);
+}
+
+.inputBox:first-of-type {
+  margin-bottom: 15px;
+}
+
+.inputBox input {
+  background-color: transparent;
+  width: 100%;
+  height: 100%;
+  outline: 0;
+  border: 1px solid var(--accent-color);
+  border-radius: 50px;
+  color: var(--font-color);
+  padding: 0 2.5rem 0 1.5rem;
+}
+
+.inputBox input::placeholder {
+  color: var(--font-color);
+  font-weight: 400;
+}
+
+.icons {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  bottom: 50%;
+  transform: translateY(-50%);
+  color: var(--font-color);
+}
+
+.rememberForgot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: .75rem;
+  color: var(--font-color);
+}
+
+.rememberForgot label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.rememberForgot label input {
+  accent-color: var(--font-color);
+}
+
+.rememberForgot a {
+  color: var(--font-color);
+  text-decoration: none;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--accent-color);
+  border-radius: 50px;
+  font-weight: 700;
+  background-color: var(--primary-color);
+  color: var(--font-color);
+}
+
+.register {
+  display: flex;
+  justify-content: center;
+  font-size: .75rem;
+  gap: 5px;
+  margin-top: 5px;
+  color: var(--font-color);
+}
+
+.register a {
+  color: var(--font-color);
+  text-decoration: none;
+  font-weight: 600;
+}
+
